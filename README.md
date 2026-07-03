@@ -1,3 +1,3 @@
-# Oorvashee Backend
+# Kameshwari Backend
 
-Backend API for Oorvashee ecommerce platform.
+Backend API for Kameshwari ecommerce platform.
